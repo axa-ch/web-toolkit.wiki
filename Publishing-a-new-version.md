@@ -10,7 +10,7 @@ where all your changes are merged into.
 npm version prerelease -m "Bump version to %s"
 ```
 
-We currently bump our `prerelease` version,
+💡 We currently bump our `prerelease` version,
 which is the last digit in ex. `v1.0.0-alpha.1`.
 You could replace `prerelease` with `minor`, `major` or `patch`;
 it depends what impact your changes have
