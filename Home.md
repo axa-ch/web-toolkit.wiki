@@ -4,10 +4,10 @@
 If you're on the lookout for the official toolkit docs,
 head to [design.axa.com/toolkit](https://design.axa.com/toolkit/).
 
-## For contributors
+## Contributors
 
 * [[Roadmap|Roadmap]]
 
-## For core contributors
+## Core contributors
 
 * [[Releasing|Releasing]]
