@@ -1,8 +1,6 @@
-### General
+### Contributors
 
 [[Roadmap|Roadmap]]
-
-### Contributors
 
 ### Core Contributors
 
