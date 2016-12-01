@@ -4,6 +4,10 @@ These things are related to the writing style and the tone of voice
 and should make it easy for readers to understand the content
 and also be able to identify with the information written.
 
+🚨 Are you contributing? No worries, if you don't get all the
+rules right from the start we'll help you out making
+your docs compliant to these guidelines!
+
 # Written text
 
 The text in the AXA Web Toolkit should describe the components,
