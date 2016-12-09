@@ -21,4 +21,4 @@ so we can discuss this roadmap.
 # `v2.0.0` on Bootstrap v4 release date
 
 * Breaking feedback from the community
-* Upgrade to Bootstrap 4
+* Upgrade to Bootstrap 4 (tracked in [axa-group/web-toolkit#95](https://github.com/axa-group/web-toolkit/issues/95))
