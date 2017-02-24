@@ -6,13 +6,13 @@ roadmap, that is transparent to everyone.
 See what's up next and in the near future! If you don't agree simply let us know,
 so we can discuss this roadmap.
 
-# `v1.0.0` in December 2016
+# `v1.0.0` in February 2017
 
 * [ ] Footer component
 * [ ] Tree menu
 * [ ] Icons
 
-# `v1.1.0` in January 2017
+# `v1.1.0` in March 2017
 
 * [ ] Non-breaking feedback from the community
 * [ ] Neat Forms
