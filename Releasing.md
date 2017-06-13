@@ -47,11 +47,13 @@ yarn build
 Finally it's time to publish the built toolkit to `npmjs`.
 
 ```sh
-yarn publish --access public
+npm publish --access public
 ```
 
 🚨 Don't forget the `--access public`, because our package name
 is scoped, the default is `restricted`, which we don't want!
+
+☝️ Use `npm` here, because `yarn` wants you to bump the version again!
 
 ### :six: Create the `web-toolkit-vX.Y.Z-dist.zip` file and upload it to the GitHub release page
 
