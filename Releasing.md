@@ -7,14 +7,11 @@ where all your changes are merged into.
 ### :one: Bump the version and tell the world what changed in a couple of words.
 
 ```
-npm version prerelease -m "Bump version to %s"
+yarn version --new-version v2.0.0-alpha.3
 ```
 
 💡 We currently bump our `prerelease` version,
 which is the last digit in ex. `v1.0.0-alpha.1`.
-You could replace `prerelease` with `minor`, `major` or `patch`;
-it depends what impact your changes have
-on the previous release.
 
 The command will do all these things:
 
@@ -41,8 +38,8 @@ If there's no entry yet, create it by adding release notes from the `tags` page.
 Build the toolkit.
 
 ```sh
-npm install
-npm run build
+yarn
+yarn build
 ```
 
 ### :five: Publish it to `npmjs`
@@ -50,7 +47,7 @@ npm run build
 Finally it's time to publish the built toolkit to `npmjs`.
 
 ```sh
-npm publish --access public
+yarn publish --access public
 ```
 
 🚨 Don't forget the `--access public`, because our package name
@@ -59,7 +56,7 @@ is scoped, the default is `restricted`, which we don't want!
 ### :six: Create the `web-toolkit-vX.Y.Z-dist.zip` file and upload it to the GitHub release page
 
 ```sh
-npm run release:dist:zip
+yarn release:dist:zip
 ```
 
 Then upload the newly generated `web-toolkit-vX.Y.Z-dist.zip` file to the new GitHub release page.
